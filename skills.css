@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+
+}
+html{
+font-size: 60%;
+overflow-x: hidden;
+
+}
+body{
+background-color: black;
+color: #ffffff;
+}
+.header{
+position: fixed;
+width: 100%;
+top: 0;
+left: 0;
+padding: 4rem 15%;
+background-color: rgba(0, 0, 0, 0.3);
+backdrop-filter: blur(10px);
+display: flex;
+justify-content: space-between;
+align-items: center;
+z-index: 1000;
+}
+ 
+.logo{
+font-size: 3rem;
+color: #ffffff;
+font-weight: 800;
+cursor: pointer;
+transition: 0.3s ease-in;
+}
+.logo:hover{
+color: rgba(255, 196, 0, 0.89);
+
+
+}
+
+.logo span{
+    background-color:  rgba(255, 196, 0, 0.89);
+     color: black;
+     transition: 0.3s ease-in;
+     border-radius: 20px;
+     padding: 10px 20px;
+}
+.logo span:hover{
+color: #ffffff;
+}
+
+.navbar a{
+font-size: 1.8rem;
+color: #ffffff;
+margin-left: 4rem;
+font-weight: 800;
+transition: 0.3s ease-in;
+letter-spacing: 3px;
+border-bottom: 1px solid transparent;
+}
+.navbar a:hover{
+color: rgba(255, 196, 0, 0.89);
+border-bottom: 1px rgba(255, 196, 0, 0.89 );
+
+}
+.button{
+font-size: 1.8rem;
+padding: 1rem 2rem;
+border-radius: 30px;
+background-color: rgba(255, 196, 0, 0.89);
+font-weight:  bold;
+transition:   0.2s ease-in;
+transform: scale(1.1);
+
+}
+.button:hover{
+color: #ffffff;
+transform: scale(1.2);
+}
